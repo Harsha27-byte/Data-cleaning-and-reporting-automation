@@ -173,26 +173,3 @@ Through this project, I gained practical experience in:
 * Automated reporting
 * Python-based data analytics
 
-## 🔮 Future Improvements
-
-Possible future enhancements include:
-
-* Adding interactive dashboards using Power BI or Tableau
-* Automating report generation on a scheduled basis
-* Adding more advanced statistical analysis
-* Integrating larger datasets
-* Creating an interactive web-based dashboard
-
-## 👩‍💻 Author
-
-**Parnika P**
-
-Aspiring Data Analyst | Python | Data Analytics | Data Visualization
-
-## ⭐ Acknowledgement
-
-This project was developed as part of my learning journey in **Python and Data Analytics**, with a focus on practical data cleaning, analysis, visualization, and reporting automation.
-
----
-
-⭐ **If you find this project useful, consider giving the repository a star!**
